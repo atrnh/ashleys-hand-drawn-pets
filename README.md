@@ -18,9 +18,9 @@ activity animations and directional look poses.
   <tbody>
     <tr>
       <td><strong>Punpun</strong><br>An unofficial hand-drawn homage to the simplified bird-like protagonist of Inio Asano's dark coming-of-age manga <a href="https://www.viz.com/goodnight-punpun"><em>Goodnight Punpun</em> (<em>Oyasumi Punpun</em>)</a>.</td>
-      <td><img src="previews/punpun/idle.gif" width="192" alt="Punpun idle animation"></td>
-      <td><img src="previews/punpun/waving.gif" width="192" alt="Punpun waving animation"></td>
-      <td><img src="previews/punpun/running.gif" width="192" alt="Punpun working animation"></td>
+      <td><img src="previews/punpun/idle.gif" width="120px" alt="Punpun idle animation"></td>
+      <td><img src="previews/punpun/waving.gif" width="120px" alt="Punpun waving animation"></td>
+      <td><img src="previews/punpun/running.gif" width="120px" alt="Punpun working animation"></td>
     </tr>
   </tbody>
 </table>
@@ -31,19 +31,19 @@ activity animations and directional look poses.
 <table>
   <tbody>
     <tr>
-      <td align="center"><strong>Idle</strong><br><img src="previews/punpun/idle.gif" width="192" alt="Punpun idle animation"></td>
-      <td align="center"><strong>Running right</strong><br><img src="previews/punpun/running-right.gif" width="192" alt="Punpun running right animation"></td>
-      <td align="center"><strong>Running left</strong><br><img src="previews/punpun/running-left.gif" width="192" alt="Punpun running left animation"></td>
+      <td align="center"><strong>Idle</strong><br><img src="previews/punpun/idle.gif" width="120px" alt="Punpun idle animation"></td>
+      <td align="center"><strong>Running right</strong><br><img src="previews/punpun/running-right.gif" width="120px" alt="Punpun running right animation"></td>
+      <td align="center"><strong>Running left</strong><br><img src="previews/punpun/running-left.gif" width="120px" alt="Punpun running left animation"></td>
     </tr>
     <tr>
-      <td align="center"><strong>Waving</strong><br><img src="previews/punpun/waving.gif" width="192" alt="Punpun waving animation"></td>
-      <td align="center"><strong>Jumping</strong><br><img src="previews/punpun/jumping.gif" width="192" alt="Punpun jumping animation"></td>
-      <td align="center"><strong>Failed</strong><br><img src="previews/punpun/failed.gif" width="192" alt="Punpun failed animation"></td>
+      <td align="center"><strong>Waving</strong><br><img src="previews/punpun/waving.gif" width="120px" alt="Punpun waving animation"></td>
+      <td align="center"><strong>Jumping</strong><br><img src="previews/punpun/jumping.gif" width="120px" alt="Punpun jumping animation"></td>
+      <td align="center"><strong>Failed</strong><br><img src="previews/punpun/failed.gif" width="120px" alt="Punpun failed animation"></td>
     </tr>
     <tr>
-      <td align="center"><strong>Waiting</strong><br><img src="previews/punpun/waiting.gif" width="192" alt="Punpun waiting animation"></td>
-      <td align="center"><strong>Running</strong><br><img src="previews/punpun/running.gif" width="192" alt="Punpun working animation"></td>
-      <td align="center"><strong>Review</strong><br><img src="previews/punpun/review.gif" width="192" alt="Punpun review animation"></td>
+      <td align="center"><strong>Waiting</strong><br><img src="previews/punpun/waiting.gif" width="120px" alt="Punpun waiting animation"></td>
+      <td align="center"><strong>Running</strong><br><img src="previews/punpun/running.gif" width="120px" alt="Punpun working animation"></td>
+      <td align="center"><strong>Review</strong><br><img src="previews/punpun/review.gif" width="120px" alt="Punpun review animation"></td>
     </tr>
   </tbody>
 </table>
