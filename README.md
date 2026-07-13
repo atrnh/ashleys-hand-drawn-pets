@@ -6,10 +6,15 @@ activity animations and directional look poses.
 
 ## Available pets
 
+### Punpun
+
+An unofficial hand-drawn homage to the simplified bird-like protagonist of
+Inio Asano's dark coming-of-age manga
+[*Goodnight Punpun* (*Oyasumi Punpun*)](https://www.viz.com/goodnight-punpun).
+
 <table>
   <thead>
     <tr>
-      <th>Pet</th>
       <th>Idle</th>
       <th>Waving</th>
       <th>Running</th>
@@ -17,13 +22,18 @@ activity animations and directional look poses.
   </thead>
   <tbody>
     <tr>
-      <td><strong>Punpun</strong><br>An unofficial hand-drawn homage to the simplified bird-like protagonist of Inio Asano's dark coming-of-age manga <a href="https://www.viz.com/goodnight-punpun"><em>Goodnight Punpun</em> (<em>Oyasumi Punpun</em>)</a>.</td>
       <td><img src="previews/punpun/idle.gif" width="120px" alt="Punpun idle animation"></td>
       <td><img src="previews/punpun/waving.gif" width="120px" alt="Punpun waving animation"></td>
       <td><img src="previews/punpun/running.gif" width="120px" alt="Punpun working animation"></td>
     </tr>
   </tbody>
 </table>
+
+Install Punpun without cloning the repository:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/atrnh/ashleys-hand-drawn-pets/main/install-pet.sh | sh -s -- punpun
+```
 
 <details>
 <summary><strong>See every Punpun animation</strong></summary>
@@ -50,27 +60,31 @@ activity animations and directional look poses.
 
 </details>
 
-## Install
+Use `sh -s -- --force punpun` at the end of the command to replace an existing
+installation.
 
-Clone the repository and install Punpun:
+## Install multiple pets
+
+Clone the repository when you want to install every available pet or contribute
+to the collection:
 
 ```sh
 git clone https://github.com/atrnh/ashleys-hand-drawn-pets.git
 cd ashleys-hand-drawn-pets
-./install.sh punpun
+./install.sh
 ```
 
-Running `./install.sh` without a pet name installs every available pet. Other
-installer options:
+The clone-based installer can also install one named pet:
 
 ```sh
+./install.sh punpun
 ./install.sh --list          # list available pets
 ./install.sh --force punpun  # replace an existing Punpun installation
 ./install.sh --help          # show usage
 ```
 
 Pets are installed under `${CODEX_HOME:-$HOME/.codex}/pets`. The installer
-requires only a POSIX-compatible shell and standard system file utilities.
+requires a POSIX-compatible shell; remote installation also requires `curl`.
 
 ## Use
 
