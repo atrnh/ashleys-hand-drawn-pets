@@ -17,7 +17,7 @@ activity animations and directional look poses.
   </thead>
   <tbody>
     <tr>
-      <td><strong>Punpun</strong><br>A simple black-and-white hand-drawn bird with a striped scarf.</td>
+      <td><strong>Punpun</strong><br>An unofficial hand-drawn homage to the simplified bird-like protagonist of Inio Asano's dark coming-of-age manga <a href="https://www.viz.com/goodnight-punpun"><em>Goodnight Punpun</em> (<em>Oyasumi Punpun</em>)</a>.</td>
       <td><img src="previews/punpun/idle.gif" width="192" alt="Punpun idle animation"></td>
       <td><img src="previews/punpun/waving.gif" width="192" alt="Punpun waving animation"></td>
       <td><img src="previews/punpun/running.gif" width="192" alt="Punpun working animation"></td>
